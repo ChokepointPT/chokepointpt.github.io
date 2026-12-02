@@ -1052,5 +1052,25 @@
   "tag": "商业",
   "body": "## 发生了什么\n- 这条消息有三件事：AWS积压订单超过4960亿，AWS增长37%，英特尔还在亏损。\n- 闪迪的财报快要公布，大家都在等。\n\n## 关键数字\n- 4960亿是积压订单。简单说，就是客户已经签了合同、但还没交付完的订单总额。\n- 37%是AWS的增长速度，说明它没有放慢。\n\n## 为什么重要\n- 积压订单多，意味着未来一段时间有活可干，不只是这个季度的热闹。\n- 同样是科技公司，有的在亏，有的在快速增长。这种对比能帮你看清行业现在的重心在哪里。\n\n## 简单说\n- AWS订单排得很长，增速也没掉，云业务依然很强。\n</br>",
   "en_tries": 3
+ },
+ {
+  "link": "/ChokepointPT/status/2115836307918491754",
+  "text": "业绩会讲得好听，还是要看财报里的毛利率。同行 Lumentum 最新一季毛利率 47.4%，AAOI 只有 27.7%。就看旭创能不能守住这条线。",
+  "src": "中际旭创 Q3 业绩会，交流下来比 h1 好太多了，敢说，敢展望，敢畅享！\n\n我之前就吐槽过旭创 h1 太他妈的保守了，以至于我觉得是装过头了，但是跟旭创对比，我觉得强龙只有一个，二哥就是二哥，以后尽量叫，大哥和熊二！",
+  "src_link": "/tuolaji2024/status/2115825493811621898",
+  "at": 1796192220.620336,
+  "why": "daily pick, 1932 views",
+  "n": 58,
+  "cover": "",
+  "page_url": "",
+  "title": "同行毛利率47.4%和27.7%，中际旭创业绩会要看的就是这条线",
+  "deck": "业绩会说得再漂亮，毛利率才是公司实际留下多少钱的硬证据，所以这个数字比任何展望都值得盯。",
+  "tag": "商业",
+  "body": "## 发生了什么\n中际旭创开了三季度业绩会。有人会后交流下来，觉得这次比上半年讲得好太多，敢说，也敢展望。之前大家吐槽它上半年太保守，甚至怀疑是故意装过头。语气变了，但语气不等于利润。\n\n## 关键数字\n- 同行 Lumentum 最新一季毛利率 47.4%\n- 同行 AAOI 最新一季毛利率只有 27.7%\n- 这次材料里没有给出中际旭创自己的毛利率，要去看它的财报才知道\n\n## 简单说\n毛利率就是每一块钱收入扣掉直接成本后，还剩下的比例。它高，说明产品有定价权，别人不容易压价。业绩会可以讲故事，财报里的毛利率才是账本。\n\n## 为什么重要\n光模块是数据中心里负责高速传输的关键零件，行业热不热，最后要看的是谁能把利润留在自己手里。同行两家差距很大，旭创能不能守住这条线，决定了它那些好听的话是不是真的。",
+  "en": {
+   "title": "Peer gross margins of 47.4% and 27.7%: the line to watch in Zhongji Innolight's earnings call",
+   "deck": "A company can sound strong on an earnings call, but gross margin is the hard proof of how much money it actually keeps, so that number deserves more attention than any outlook.",
+   "body": "## What happened\nZhongji Innolight held its third-quarter earnings call. People who talked with the company afterward said it was much better than the first-half call. It spoke with more confidence and gave an outlook. Before this, people had criticized its first-half talk as too conservative. Some even suspected it was overdoing it on purpose. The tone has changed. But tone is not profit.\n\n## Key numbers\n- Peer Lumentum's gross margin in its latest quarter: 47.4%\n- Peer AAOI's gross margin in its latest quarter: only 27.7%\n- The material does not give Zhongji Innolight's own gross margin. You need its financial report to find it.\n\n## In short\nGross margin is the share of each dollar of revenue that is left after direct costs are subtracted. A high margin means the product has pricing power, so rivals cannot easily push prices down. An earnings call can tell a story. The gross margin in the financial report is the ledger.\n\n## Why it matters\nOptical modules are key parts that handle high-speed data transmission in data centers. Whether the industry is hot depends on who gets to keep the profit. The two peers are far apart. Whether Innolight can hold this line will decide whether its upbeat words are true."
+  }
  }
 ]
