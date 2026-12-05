@@ -1100,5 +1100,25 @@
   "tag": "商业",
   "body": "## 发生了什么\n最近有人设计了一款纯电版的大众桑塔纳、捷达，网上聊得很热。连捷达的德国总经理都出来回应了。很多人觉得，这两款车是一代人的记忆，要是真按网友的设计做成纯电版，价格在8万以内，情怀和钱包都能满足。\n\n## 关键数字\n这件事只盯一个数字，就是8万以内。它是网友设想的价格线，也是整件事最硬的门槛。\n\n## 怎么做到的\n难点不在外形，而在电池包。纯电车的成本是一层层往下传的，先落到电芯和电机供应商手里，整车厂最后才拿到。所以车能不能卖到8万以内，先要看上游电池和电机的价格，而不是设计图画得多像老车。\n\n## 简单说\n情怀可以复刻，外形、回忆和味道都能照着做。但电池价格不会因为情怀降，8万这条线过不过，要看电池包这笔账。\n\n## 为什么重要\n复古车卖的是情怀，但价格是真门槛。很多人以为设计做好了，成本自然会降下来，其实成本是从供应链一层层压过来的。",
   "en_tries": 3
+ },
+ {
+  "link": "/ChokepointPT/status/2115828292897198376",
+  "text": "AMD收赛灵思也是全换股 老股东最后只剩74% 稀释不可怕 关键是lite的光模块值不值这40%",
+  "src": "麦威尔真要靠股票收购lite需要增发40%左右\n\n真把自己股东当血包了",
+  "src_link": "/IamRamenPanda/status/2115827869515759705",
+  "at": 1796451420.360663,
+  "why": "daily pick, 1865 views",
+  "n": 61,
+  "cover": "",
+  "page_url": "",
+  "title": "麦威尔想用股票买Lite，要增发约40%的新股",
+  "deck": "公司直接拿自家股票去买别家的业务，老股东手里的比例会被摊薄，所以真正要想的是买来的东西值不值。",
+  "tag": "商业",
+  "body": "## 发生了什么\n- 消息说，麦威尔想用股票收购Lite。\n- 按这个方案，大约要增发40%左右的新股。\n\n## 关键数字\n- 40%：新发出来的股票，约相当于原来股票数量的四成。\n- 74%：有个现成的参照。AMD收购赛灵思时也是全换股，老股东最后只剩74%的比例。\n\n## 怎么做到的\n- 全换股的意思是，买方不掏现金，直接拿自己的股票付给被收购的一方。\n- 新股一发，蛋糕本身没有变大，只是切成了更多块，每个老股东手里那一块的占比就变小了。这就是所谓的稀释。\n\n## 为什么重要\n- 稀释听起来很吓人，但它本身不是坏事。关键要算的是：Lite的光模块值不值这笔代价。\n- 光模块是负责传输数据的部件，能把电信号变成光信号，在机器之间快速搬运信息。业务好，多出来的股份就划算，业务平平，老股东就是白白被摊薄。\n\n## 简单说\n- 花的是股东的股票，换来的是Lite的业务。买得值，股东不亏，买得贵，就有人调侃这是把自己的股东当血包了。",
+  "en": {
+   "title": "Marvell wants to buy Lite with stock, issuing about 40% new shares",
+   "deck": "The company would use its own stock to buy another company's business. Existing shareholders would own a smaller share, so the real question is whether what it buys is worth the price.",
+   "body": "## What happened\n- Reports say Marvell wants to buy Lite with its stock.\n- Under this plan, it would issue about 40% new shares.\n\n## Key numbers\n- 40%: The new shares would equal about 40% of the existing share count.\n- 74%: There is a ready comparison. When AMD bought Xilinx, it was also an all-stock deal. Old shareholders ended up with 74%.\n\n## How it works\n- An all-stock deal means the buyer pays no cash. It hands the seller its own shares instead.\n- When new shares are issued, the pie does not get bigger. It is just cut into more pieces. Each old shareholder's slice gets smaller. This is called dilution.\n\n## Why it matters\n- Dilution sounds scary, but it is not bad in itself. The key question is whether Lite's optical modules are worth the cost.\n- Optical modules are parts that move data. They turn electrical signals into light signals, so machines can send information quickly. If the business is strong, the extra shares are a good deal. If it is average, old shareholders are simply diluted for nothing.\n\n## In short\n- It spends shareholders' stock to get Lite's business. If the price is fair, shareholders do not lose out. If the price is too high, some people joke that it is treating its shareholders like a blood bag."
+  }
  }
 ]
