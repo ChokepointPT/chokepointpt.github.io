@@ -1140,5 +1140,25 @@
    "deck": "Whether stock prices or earnings reports move first decides where you should look during a sharp drop.",
    "body": "## What Happened\n\nWhen people woke up, US stocks had crashed too. Many people's first reaction was: shouldn't a proper market be stable? How did it suddenly get this chaotic?\n\n## The Rules Did Not Change\n\nThe author's view is that the rules themselves did not change. What changed is that stock prices moved first, while the earnings reports had not caught up. The stock price reacted early. The real performance numbers came later.\n\n## In short\n\n- Stock prices often move first. Earnings move later.\n- The author's rule is that cash flow must show up in the numbers first. Only then does the stock price follow.\n- The same order holds during a crash.\n\n## Why It Matters\n\nIf you only watch stock price moves, it is easy to get swept up in emotion. First look at the cash flow in the earnings report, meaning the money actually coming in, and check whether it has shown up in the numbers. Then judge whether the price holds up. This gives you a firmer footing."
   }
+ },
+ {
+  "link": "/ChokepointPT/status/2116668870480302269",
+  "text": "Claude Opus5.5可用的中转站不多 建议找支持API直连的 避免被降智或伪装",
+  "src": "有没有推荐的中转站？想用Claude Opus5.5，有没有什么办法找到那种不是 DS 伪装或者会随便降智的中转站🤔",
+  "src_link": "/jlxc2001/status/2116550096871473306",
+  "at": 1796624220.3331761,
+  "why": "daily pick, 1797 views",
+  "n": 63,
+  "cover": "",
+  "page_url": "",
+  "title": "Claude Opus 5.5 中转站不多，先认清直连再下手",
+  "deck": "想用最新的 Claude Opus 5.5 却怕被换模型或被降智，选对接入方式比到处问更关键。",
+  "tag": "实操",
+  "body": "## 发生了什么\n\n有人想用 Claude Opus 5.5，却发现能用的中转站不多。他担心有的中转站会伪装成别的模型，比如原帖提到的 DS，或者随便降低模型能力，于是来问有没有靠谱的推荐。\n\n## 中转站是什么\n\n中转站就是中间人。你的请求先发给它，它再转给模型厂商，结果原路送回来。中间多了一层，你就不容易直接看出背后跑的是哪个模型、质量怎么样。\n\n## 怎么避坑\n\n- 优先找支持 API 直连的中转站\n- 直连的意思是请求走的路更直接，中间环节少，被换模型或降智的空间也小\n- 不要只听别人说好，先用简单问题试一试，看回答是否稳定\n\n## 简单说\n\nOpus 5.5 的中转站本来就不多。找的时候先确认它支持不支持 API 直连，再决定用不用，能少踩一些坑。",
+  "en": {
+   "title": "Few Relay Stations Offer Claude Opus 5.5, So Learn About Direct Access First",
+   "deck": "You want the latest Claude Opus 5.5 but worry it could be swapped or made weaker. Choosing the right access method matters more than asking around.",
+   "body": "## What Happened\n\nSomeone wanted to use Claude Opus 5.5 but found few relay stations that offer it. They worried that some relay stations might pose as other models, such as the DS mentioned in the original post, or quietly lower the model's ability. So they asked for trusted recommendations.\n\n## What a Relay Station Is\n\nA relay station is a middleman. Your request goes to it first, and it forwards the request to the model provider. The result then comes back the same way. With one more layer in between, it is harder to tell which model is actually running or how good its output is.\n\n## How to Avoid the Pitfalls\n\n- Look first for relay stations that support direct API access\n- Direct means the request takes a more direct route with fewer steps in between, so there is less room for the model to be swapped or weakened\n- Do not just trust what others say. Test with a simple question first and check whether the answers stay consistent\n\n## In Short\n\nFew relay stations offer Opus 5.5 to begin with. When you look, first check whether the station supports direct API access, then decide whether to use it. That can help you avoid some pitfalls."
+  }
  }
 ]
