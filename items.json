@@ -1160,5 +1160,21 @@
    "deck": "You want the latest Claude Opus 5.5 but worry it could be swapped or made weaker. Choosing the right access method matters more than asking around.",
    "body": "## What Happened\n\nSomeone wanted to use Claude Opus 5.5 but found few relay stations that offer it. They worried that some relay stations might pose as other models, such as the DS mentioned in the original post, or quietly lower the model's ability. So they asked for trusted recommendations.\n\n## What a Relay Station Is\n\nA relay station is a middleman. Your request goes to it first, and it forwards the request to the model provider. The result then comes back the same way. With one more layer in between, it is harder to tell which model is actually running or how good its output is.\n\n## How to Avoid the Pitfalls\n\n- Look first for relay stations that support direct API access\n- Direct means the request takes a more direct route with fewer steps in between, so there is less room for the model to be swapped or weakened\n- Do not just trust what others say. Test with a simple question first and check whether the answers stay consistent\n\n## In Short\n\nFew relay stations offer Opus 5.5 to begin with. When you look, first check whether the station supports direct API access, then decide whether to use it. That can help you avoid some pitfalls."
   }
+ },
+ {
+  "link": "/ChokepointPT/status/2119247281916399897",
+  "text": "158个招标加起来1130亿，平均一个七亿多。招标是订单，80到120个投运项目才是交付。两个数字别混着算。",
+  "src": "中国数据中心部分现状，\n\n11 月审批通过新建的项目有89 个，分布在山东 15 个、广东 12 个、新疆 11 个、内蒙古 9 个、湖北 7 个。\n\n1、交付规模：前10个月公开可追踪的投运/交付项目约80-120个，前7个月亿元级招标大单超158个、合计超1130亿元，另有50多个项目完成备案。",
+  "src_link": "/tuolaji2024/status/2119244343970279732",
+  "at": 1796710622.060277,
+  "why": "daily pick, 1795 views",
+  "n": 64,
+  "cover": "",
+  "page_url": "",
+  "title": "158个大单超1130亿，真正投运的只有80到120个",
+  "deck": "订单和交付不是一回事，分清它们，才看得出中国数据中心这轮热潮实际落地了多少。",
+  "tag": "商业",
+  "body": "## 发生了什么\n\n前7个月，中国公开可查的亿元级数据中心招标超过158个，合计超过1130亿元。另外还有50多个项目完成了备案。\n\n招标说白了就是下订单，订单还没变成机房。同样按公开可追踪的口径，前10个月投运或交付的项目大约只有80到120个。两个统计的时间段不一样，不能直接相减，但差距已经很明显。\n\n## 关键数字\n\n1130亿除以158个，平均每个大单七亿多。这是订单的平均体量，不代表每个项目都已经建成。\n\n11月新增审批通过的新建项目有89个，分布在山东15个、广东12个、新疆11个、内蒙古9个、湖北7个。审批通过只是拿到了许可，离投入使用还有一段路。\n\n## 为什么重要\n\n数据中心就是放服务器的大型机房。从下单、审批到真正投用，中间每一步都是实打实的工作量。所以看到\"千亿级\"的新闻，先问一句：这说的是订单、审批，还是已经投入使用的项目？\n\n这些数字来自公开披露的统计，口径不完全统一，读的时候要看清楚它数的到底是什么。\n\n## 简单说\n\n订单多不等于机房多。158个大单是起点，80到120个投运才是结果，中间的差距，就是这一轮热潮还没走完的路。",
+  "en_tries": 1
  }
 ]
