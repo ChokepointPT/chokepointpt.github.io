@@ -1176,5 +1176,25 @@
   "tag": "商业",
   "body": "## 发生了什么\n\n前7个月，中国公开可查的亿元级数据中心招标超过158个，合计超过1130亿元。另外还有50多个项目完成了备案。\n\n招标说白了就是下订单，订单还没变成机房。同样按公开可追踪的口径，前10个月投运或交付的项目大约只有80到120个。两个统计的时间段不一样，不能直接相减，但差距已经很明显。\n\n## 关键数字\n\n1130亿除以158个，平均每个大单七亿多。这是订单的平均体量，不代表每个项目都已经建成。\n\n11月新增审批通过的新建项目有89个，分布在山东15个、广东12个、新疆11个、内蒙古9个、湖北7个。审批通过只是拿到了许可，离投入使用还有一段路。\n\n## 为什么重要\n\n数据中心就是放服务器的大型机房。从下单、审批到真正投用，中间每一步都是实打实的工作量。所以看到\"千亿级\"的新闻，先问一句：这说的是订单、审批，还是已经投入使用的项目？\n\n这些数字来自公开披露的统计，口径不完全统一，读的时候要看清楚它数的到底是什么。\n\n## 简单说\n\n订单多不等于机房多。158个大单是起点，80到120个投运才是结果，中间的差距，就是这一轮热潮还没走完的路。",
   "en_tries": 3
+ },
+ {
+  "link": "/ChokepointPT/status/2121073644847890697",
+  "text": "分界线还是订单。Lumentum 最新一季收入 $1.01B，同比涨 109.3%，毛利率 47.4%。先看毛利率守不守得住，再谈重新计价。",
+  "src": "接下来可能发生的事情，\n\n1，cpo，pcb，ai 投资等都会下调定量和重新计价。\n2，npo 上调定量和重新计价。 https://t.co/jtD1toGtne",
+  "src_link": "/tuolaji2024/status/2121069918598856934",
+  "at": 1796797020.591462,
+  "why": "daily pick, 1792 views",
+  "n": 65,
+  "cover": "https://pbs.twimg.com/media/HW-MNyvbAAAtSzr.jpg",
+  "page_url": "",
+  "title": "Lumentum 收入同比涨 109.3%，先看毛利率 47.4% 守不守得住",
+  "deck": "收入涨得快不代表这门生意一直好，接下来要看订单量和毛利率能不能守住。",
+  "tag": "商业",
+  "body": "## 发生了什么\nLumentum 最新一季收入是 $1.01B，同比涨了 109.3%。增长这么快，很容易让人以为行情会一直往上走。但有人提醒，真正的分界线是订单。\n\n文章列了两种可能。第一种是 CPO、PCB、AI 投资这几个方向，订单量预期和估值可能被往下调。第二种是 NPO 方向，订单量和估值可能被往上调。一降一升，说明同一波 AI 热潮里，不同环节的命运可能不一样。\n\n## 关键数字\n- 收入 $1.01B，同比涨 109.3%\n- 毛利率 47.4%\n\n毛利率的意思是：每一块钱收入里，扣掉直接的生产成本，还剩下的那部分比例。增长快不等于赚得多，毛利率能不能守住，才是判断好坏的第一步。\n\n## 这些词是什么\n- CPO：共封装光学，把光器件和芯片放得更近，让 AI 机房里的数据传得更快。\n- PCB：印刷电路板，电子设备里承载元件、连接线路的底板。\n- NPO：原文没有解释，这里不乱猜。\n\n## 为什么重要\n作者的意思很直接：先看毛利率守不守得住，再谈重新计价。收入涨了，如果利润率被压下去，\"涨得多\"就不一定是好事。反过来，如果订单量和利润都撑得住，市场才有理由给出更高的估值。\n\n## 简单说\nAI 这波热潮里，钱会流向哪一环，不能只看谁增长快。要看订单还在不在，利润率稳不稳。Lumentum 的数字很亮，但真正的答案还在后面的订单和毛利率里。，Note: I left out the 投资角度 section. The texts don't give Lumentum's ticker, and I didn't want to add one from outside. The source also never explains NPO, so the page says so instead of guessing.",
+  "en": {
+   "title": "Lumentum revenue up 109.3% year over year. Watch whether the 47.4% gross margin holds.",
+   "deck": "Fast revenue growth does not mean the business stays good. Next, watch whether order volume and gross margin can hold.",
+   "body": "## What happened\nLumentum's latest quarter revenue was $1.01B. That is up 109.3% year over year. Growth this fast can make it look like the rally will keep going. But one commentator warns that the real dividing line is orders.\n\nThe article lists two possibilities. The first is that for the CPO, PCB and AI investment areas, order volume expectations and valuations could be revised down. The second is that for the NPO area, order volume and valuations could be revised up. One down and one up suggests that different parts of the same AI boom may have different outcomes.\n\n## Key numbers\n- Revenue $1.01B, up 109.3% year over year\n- Gross margin 47.4%\n\nGross margin is the share of each dollar of revenue that is left after subtracting direct production costs. Fast growth does not mean more profit. Whether gross margin can hold is the first test of the business.\n\n## What these terms mean\n- CPO: co-packaged optics. It places optical parts closer to chips, so data moves faster in AI data centers.\n- PCB: printed circuit board. The base board that holds electronic parts and connects their circuits.\n- NPO: the source does not explain this term, so it is not guessed here.\n\n## Why it matters\nThe author's point is direct. First check whether gross margin can hold, then talk about a new valuation. If revenue rises but profit margin is pushed down, big growth is not necessarily good news. Put the other way, if order volume and profit both hold up, the market has a reason to assign a higher valuation.\n\n## In short\nWhich link in the AI boom money flows to cannot be judged by growth alone. Check whether orders are still there and whether profit margins are stable. Lumentum's numbers look strong, but the real answer is still ahead, in its orders and gross margin."
+  }
  }
 ]
