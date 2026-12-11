@@ -1212,5 +1212,25 @@
   "tag": "商业",
   "body": "## 发生了什么\n\n谷歌一天跌了13%，跌幅很大。有人把原因归到一份合作伙伴名单上，但这份名单撑不起这么大的跌幅。\n\n真正值得看的，是谷歌自己的现金流表。名单是不是真的，另说。\n\n## 关键数字\n\n- 一个季度的资本开支是514亿。资本开支就是公司花在服务器、芯片和数据中心这些\"大家伙\"上的钱。\n- 自由现金流转成负91亿。自由现金流可以理解为公司赚来的现金，扣掉这些投入之后还剩多少。变成负数，意思是不但没剩下，还倒贴了91亿。\n\n## 简单说\n\n大公司为了跑AI，要往基础设施里砸大量的钱。钱砸得太快，账面上的现金就被吃掉了。市场看到的，正是这个转折。\n\n## 为什么重要\n\n大钱投进去，什么时候能赚回来，是市场最关心的问题。现金流转负，说明投入的速度超过了赚钱的速度，这才是股价波动最实在的理由。所以遇到这种新闻，先看财报，比听传言靠谱。",
   "en_tries": 3
+ },
+ {
+  "link": "/ChokepointPT/status/2119273522715623592",
+  "text": "规则谁定的，先看谁卡着HBM和电力。这条链上定规则的人先收钱，懂规则的人排后面，连排队的号都是别人发的。",
+  "src": "都是一个道理\n\n不管多强大都要学会懂规则，除非你强到规则又你来定。 https://t.co/JeeFzy8j0s",
+  "src_link": "/JZhen72937/status/2119241243800526946",
+  "at": 1796969825.374927,
+  "why": "daily pick, 1754 views",
+  "n": 67,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2119241090465210368/img/3uFL7PyQ3Jv7GxDP.jpg",
+  "page_url": "",
+  "title": "规则谁定？先看谁卡着HBM和电力",
+  "deck": "这句话的意思是，产业链里掌握关键资源的一方，往往也掌握规则，普通人想不被牵着走，就得先看懂规则。",
+  "tag": "深度",
+  "body": "## 发生了什么\n这段话说的是一条产业链里的权力问题。规则是谁定的，要先看谁卡着关键环节。文章点名了两样东西：HBM和电力。\n\n## 先搞懂两个词\n- HBM（高带宽内存）：可以想成AI芯片旁边的高速仓库。芯片算得快不快，很大程度取决于数据能不能及时搬过来。\n- 电力：机器要跑起来就得有电。电不够，再好的芯片也只能等。\n\n## 谁先收钱\n原文的说法是，定规则的人先收钱，懂规则的人排在后面。掌握卡点的一方先拿到好处，真正看懂规则的人反而要等。\n\n## 排队的号是谁发的\n最扎心的一句是：连排队的号都是别人发的。意思是，连你在队伍里的位置，也不是你自己能决定的。\n\n## 简单说\n- 不管你多厉害，都要学会懂规则。\n- 除非你强到规则可以由你来定。\n\n## 为什么重要\n原文的结论是“都是一个道理”。这个道理不只适用于芯片和电力。遇到任何一条产业链或一个平台，都可以先问两句：卡脖子的是什么，规则是谁在定。",
+  "en": {
+   "title": "Who sets the rules? Look first at who controls HBM and power",
+   "deck": "In a supply chain, whoever holds the key resources often also sets the rules, so ordinary people who don't want to be pushed around need to understand the rules first.",
+   "body": "## What happened\nThis passage is about power inside a supply chain. Who sets the rules depends on who controls the key steps. The article names two of them: HBM and power.\n\n## Two terms to know first\n- HBM (high-bandwidth memory): Think of it as a high-speed warehouse next to an AI chip. How fast a chip computes depends a lot on whether data can be moved in on time.\n- Power: Machines need electricity to run. Without enough power, even the best chips have to wait.\n\n## Who gets paid first\nThe original says that the people who set the rules get paid first, and the people who understand the rules come after. The side that controls the bottleneck gets the benefit first. Those who truly understand the rules often have to wait.\n\n## Who hands out the queue number\nThe line that hits hardest is this: even the queue number is handed out by someone else. Your place in line is not something you decide yourself.\n\n## In short\n- No matter how capable you are, you need to learn to understand the rules.\n- Unless you are strong enough that you can set the rules yourself.\n\n## Why it matters\nThe article's conclusion is that it is all the same principle. This principle does not apply only to chips and power. When you face any supply chain or any platform, you can start by asking two questions: what is the bottleneck, and who sets the rules?"
+  }
  }
 ]
