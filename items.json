@@ -1247,6 +1247,11 @@
   "deck": "这笔钱一层层往下流，最后落在哪里，决定了AI热潮是真需求还是账面上的繁荣。",
   "tag": "商业",
   "body": "## 发生了什么\n这篇文章讲的是一条钱的流向。买方出的5000亿，不会直接变成机房里的机器，而是先到芯片和HBM厂商手里，变成它们的收入。这些收入再往下传，才变成电力和机房的订单。\n\n## 关键数字\n- 5000亿：买方出的钱，是整条链的起点。\n- 1000：自损的部分。文章没说它落在哪一层，而这恰恰决定了它到底是谁的亏。\n\n## 怎么做到的\nHBM是高带宽内存，可以理解成紧贴AI芯片的一块超快仓库。芯片算得快不快，很大程度上取决于数据能不能及时搬进搬出。所以它在链条里绕不开，它的收入会先被看到。\n\n## 为什么重要\n看AI投资，别只听故事。财报比故事先说话：收入有没有真的进到芯片和HBM的账上，订单有没有真的落到电力和机房，这些才是能核对的东西。",
-  "en_tries": 2
+  "en_tries": 2,
+  "en": {
+   "title": "The 500 billion leaving buyers first becomes chip and HBM revenue",
+   "deck": "How this money flows down the chain, and where it finally lands, decides whether the AI boom is real demand or just paper prosperity.",
+   "body": "## What happened\nThis article follows the flow of one stream of money. The 500 billion that buyers pay does not turn directly into machines in a data center. It first goes to chip and HBM makers, where it becomes their revenue. That revenue then flows further down, and only then becomes orders for power and data centers.\n\n## Key numbers\n- 500 billion: The money buyers pay. It is the starting point of the whole chain.\n- 1000: The part that is a self-inflicted loss. The article does not say which layer it falls on. That is exactly what decides whose loss it really is.\n\n## How it works\nHBM stands for high-bandwidth memory. Think of it as a super-fast warehouse that sits close to AI chips. How fast a chip can compute depends a lot on whether data can move in and out in time. So HBM cannot be skipped in the chain. Its revenue is the first to be seen.\n\n## Why it matters\nWhen you look at AI investments, do not just listen to the story. Financial reports speak before stories do. Are chip and HBM makers actually booking the revenue? Are orders actually reaching power and data centers? These are things you can check."
+  }
  }
 ]
