@@ -1253,5 +1253,25 @@
    "deck": "How this money flows down the chain, and where it finally lands, decides whether the AI boom is real demand or just paper prosperity.",
    "body": "## What happened\nThis article follows the flow of one stream of money. The 500 billion that buyers pay does not turn directly into machines in a data center. It first goes to chip and HBM makers, where it becomes their revenue. That revenue then flows further down, and only then becomes orders for power and data centers.\n\n## Key numbers\n- 500 billion: The money buyers pay. It is the starting point of the whole chain.\n- 1000: The part that is a self-inflicted loss. The article does not say which layer it falls on. That is exactly what decides whose loss it really is.\n\n## How it works\nHBM stands for high-bandwidth memory. Think of it as a super-fast warehouse that sits close to AI chips. How fast a chip can compute depends a lot on whether data can move in and out in time. So HBM cannot be skipped in the chain. Its revenue is the first to be seen.\n\n## Why it matters\nWhen you look at AI investments, do not just listen to the story. Financial reports speak before stories do. Are chip and HBM makers actually booking the revenue? Are orders actually reaching power and data centers? These are things you can check."
   }
+ },
+ {
+  "link": "/ChokepointPT/status/2118513392763724246",
+  "text": "要素保障落地，通常先是用能指标和土地审批，钱排最后。算力网真正卡的是电。看机房项目的电力批文和开工进度，比听讲话更早知道钱去了哪。",
+  "src": "何立峰：加大对人工智能、算力网建设等领域的金融支持和要素保障。\n\n这应该不只是他的意思。 https://t.co/JBwCzYkmI6",
+  "src_link": "/tuolaji2024/status/2118510524745072789",
+  "at": 1797283020.416058,
+  "why": "daily pick, 1720 views",
+  "n": 69,
+  "cover": "https://pbs.twimg.com/media/HWZ2BOYakAAJKcZ.jpg",
+  "page_url": "",
+  "title": "国家要加钱给人工智能和算力网，但真正卡住它的可能是电",
+  "deck": "讲话只给了方向，机房能不能建成，要看电和土地有没有先到位，这比听表态更能看出钱去了哪。",
+  "tag": "商业",
+  "body": "## 发生了什么\n\n何立峰提到，要加大对人工智能、算力网建设等领域的金融支持和要素保障。这是方向性的表态，没有给出具体金额，也没有点名哪个项目。\n\n## 要素保障是什么\n\n要素保障就是把项目需要的条件配齐，比如土地、用能指标、各种审批。钱通常排在最后。土地和用能指标落实了，资金才会跟上。\n\n## 为什么电是关键\n\n算力网简单说，就是把大量计算机器放进机房里跑人工智能。机器越多越耗电，所以电力批文能不能下来，往往比资金更早决定项目能不能动。\n\n## 怎么自己验证\n\n- 看机房项目的电力批文有没有下来\n- 看开工进度是不是真的在走\n- 这两样比听讲话更早告诉你钱去了哪\n\n## 简单说\n\n表态容易，落到地上才算数。想知道钱去了哪，先看电和地，再看钱。\n\n(The source gives no numbers, so the headline has no figure. I left out 投资角度 because no listed company is named in either text.)",
+  "en": {
+   "title": "The state wants to spend more on AI and computing networks, but power may be the real bottleneck",
+   "deck": "The speech gave only a direction. Whether data centers get built depends on whether power and land arrive first. That shows where the money goes better than the statements do.",
+   "body": "## What happened\n\nHe Lifeng said the government will step up financial support and factor guarantees for areas such as AI and computing network construction. This is a directional statement. It gave no specific amount and named no projects.\n\n## What factor guarantees mean\n\nFactor guarantees means getting the conditions a project needs in place. Examples are land, energy-use quotas, and various approvals. Money usually comes last. Once land and energy quotas are secured, funding follows.\n\n## Why power is the key\n\nIn short, a computing network means large numbers of computers placed in data centers to run AI. The more machines, the more power they use. So whether power approvals come through often decides whether a project can move forward, even before funding does.\n\n## How to verify it yourself\n\n- Check whether power approvals have been issued for data center projects\n- Check whether construction progress is actually moving forward\n- These two signs tell you where the money went earlier than the speech does\n\n## In short\n\nStatements are easy. What counts is what happens on the ground. To see where the money goes, look at power and land first, then at the money."
+  }
  }
 ]
