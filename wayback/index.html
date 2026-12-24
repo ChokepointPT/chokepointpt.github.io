@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>穿越炒股：一万美元，五个年份</title>
+<meta name="description" content="带一万美元穿越到五个年份，每年全押一只股票。真实历史涨跌，看你能赢多少种选法。">
+<meta property="og:title" content="穿越炒股：一万美元，五个年份"><meta property="og:description" content="每年全押一只，真实历史涨跌。你能赢多少种选法？"><meta property="og:image" content="https://chokepointpt.github.io/wayback/og.png"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#dde6e8;--ink:#14213d;--soft:#51607a;--card:#f7fafa;--up:#b45a00;--down:#23599f;--line:#b9c7cc}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,"PingFang SC","Noto Sans SC",system-ui,sans-serif;min-height:100dvh}
+main{max-width:460px;margin:auto;padding:16px 16px 40px}header{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--soft)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px}button:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+h1{font-size:44px;line-height:1.12;margin:44px 0 14px;font-weight:800}p{color:var(--soft)}
+.main{display:block;width:100%;background:var(--ink);color:#fff;border-radius:12px;padding:15px;font-weight:700;margin-top:14px}.alt{display:block;width:100%;border:2px solid var(--ink);border-radius:12px;padding:12px;font-weight:600;margin-top:10px}
+.year{font:800 118px/1 "Avenir Next Condensed","Arial Narrow",system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:12px 0 0}
+.steps{display:flex;gap:6px;margin-top:14px}.steps i{flex:1;height:5px;border-radius:3px;background:var(--line)}.steps i.on{background:var(--ink)}
+.cash{font-size:19px;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.pick{display:flex;width:100%;justify-content:space-between;align-items:center;background:var(--card);border-radius:12px;padding:14px 16px;margin-top:10px;text-align:left;min-height:66px;border:2px solid transparent}
+.pick b{font-size:19px}.pick small{color:var(--soft);display:block;font-size:14px}.pick em{font:700 22px system-ui;font-variant-numeric:tabular-nums}.pick.me{border-color:var(--ink)}.pick:disabled{cursor:default}
+.up{color:var(--up)}.down{color:var(--down)}
+.link{color:var(--soft);text-decoration:underline;text-underline-offset:3px;width:100%;margin-top:8px}
+canvas{width:100%;border-radius:14px;display:block;margin-top:14px}.foot{font-size:13px;margin-top:22px}
+</style></head><body><main id="m"></main><script src="data.js"></script><script>
+const zh=new URLSearchParams(location.search).get('l')? new URLSearchParams(location.search).get('l')=='zh' : /^zh/.test(navigator.language), T=(a,b)=>zh?a:b, m=document.getElementById('m');
+const START=10000, ROUNDS=5, name=t=>S[t][zh?0:1], pct=r=>(r>0?'+':r<0?'\u2212':'')+Math.abs(r)+'%', cls=r=>r>0?'up':r<0?'down':'', usd=v=>'$'+Math.round(v).toLocaleString('en-US'), grow=(v,r)=>v*(1+r/100);
+document.documentElement.lang=zh?'zh':'en'; if(!zh)document.title='Wayback Trader: $10,000, five years';
+function rng(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+// The seed decides everything, so the same link always deals the same cards.
+function deal(seed){const r=rng(seed),take=(a,n)=>{a=[...a];return Array.from({length:n},()=>a.splice(Math.floor(r()*a.length),1)[0])},used=new Set();
+  return take(Object.keys(SP),ROUNDS).sort().map(y=>{const pool=Object.keys(S).filter(t=>y in S[t][2]&&!used.has(t));let c,n=0;
+    do c=take(pool,4);while(++n<200&&(!c.some(t=>S[t][2][y]>SP[y])||!c.some(t=>S[t][2][y]<=SP[y]-15)));  // each year holds a good and a bad choice
+    c.forEach(t=>used.add(t));return{y,c}})}
+const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,0)}-${String(d.getDate()).padStart(2,0)}`};
+const q=new URLSearchParams(location.search), rival=/^\d{1,12}$/.test(q.get('s')||'')?+q.get('s'):null;
+let seed,D,k,cash,log;
+function el(h){m.innerHTML=h;scrollTo(0,0)}
+const on=(id,f)=>document.getElementById(id).onclick=f;
+const note=()=>`<p class="foot">${T('涨跌是真实的全年回报，含分红。全押一只股票只适合游戏，不是投资建议。','Returns are real full-year total returns. Going all in on one stock is for games only, not advice.')}</p>`;
+function home(){const s=/^[\w-]{1,20}$/.test(q.get('d')||'')?q.get('d'):null;
+  el(`<header><b>${T('穿越炒股','Wayback Trader')}</b></header><h1>${T('一万美元<br>五个年份<br>每年全押一只','$10,000<br>Five years<br>All in, every time')}</h1>
+  <p>${s&&rival!==null?T(`朋友用这副牌赚到了 <b class="cash">${usd(rival)}</b>。你拿到的年份和股票一模一样。`,`Your friend finished this deck with <b class="cash">${usd(rival)}</b>. You get the same years and stocks.`):T('你会被扔回过去的五个年份。每年给你四只股票，选一只，全部押上。','You land in five past years. Each time you get four stocks. Pick one and bet everything.')}</p>
+  <button class="main" id="a">${s?T('接受挑战','Take the challenge'):T('玩今天这副牌','Play today\'s deck')}</button><button class="alt" id="b">${T('随机来一副','Random deck')}</button>${note()}`);
+  on('a',()=>start(s||today()));on('b',()=>start(Math.random().toString(36).slice(2,9)))}
+function start(s){seed=s;D=deal(s);k=0;cash=START;log=[];round()}
+function round(){const{y,c}=D[k];el(`<header><span class="cash">${usd(cash)}</span><span>${k+1} / ${ROUNDS}</span></header><div class="steps">${D.map((_,i)=>`<i class="${i<=k?'on':''}"></i>`).join('')}</div>
+  <div class="year">${y}</div><p id="t">${T('1 月 1 日，全押哪一只？','January 1. Where does it all go?')}</p>${c.map(t=>`<button class="pick" data-t="${t}"><span><b>${name(t)}</b><small>${t}</small></span><em></em></button>`).join('')}<div id="n"></div>`);
+  m.querySelectorAll('.pick').forEach(b=>b.onclick=()=>choose(b.dataset.t))}
+function choose(t){const{y,c}=D[k],r=S[t][2][y],before=cash;cash=grow(cash,r);log.push({y,t,r});
+  m.querySelectorAll('.pick').forEach(b=>{const x=S[b.dataset.t][2][y],e=b.querySelector('em');e.textContent=pct(x);e.className=cls(x);b.disabled=true;if(b.dataset.t==t)b.classList.add('me')});
+  document.getElementById('t').innerHTML=`${usd(before)} → <b class="cash">${usd(cash)}</b><br>${T('同年标普 500','S&P 500 that year')} ${pct(SP[y])}`;
+  document.getElementById('n').innerHTML=`<button class="main" id="x">${k+1<ROUNDS?T('穿越到下一年','Jump to the next year'):T('看成绩单','See my scorecard')}</button>`;
+  on('x',()=>{k++;k<ROUNDS?round():end()});document.getElementById('x').scrollIntoView({block:'nearest'})}
+// Every possible way to play this deck: 4 to the 5th = 1,024.
+function paths(){return D.reduce((a,{y,c})=>a.flatMap(v=>c.map(t=>grow(v,S[t][2][y]))),[START])}
+function end(){const all=paths(),beat=Math.floor(all.filter(v=>v<cash-1e-6).length/all.length*100),best=Math.max(...all),spy=D.reduce((v,{y})=>grow(v,SP[y]),START);
+  const url=`https://chokepointpt.github.io/wayback/?d=${seed}&s=${Math.round(cash)}`;
+  el(`<header><b>${T('成绩单','Scorecard')}</b></header><canvas id="c" width="1080" height="1350" role="img" aria-label="${usd(cash)}"></canvas>
+  ${rival!==null&&seed==q.get('d')?`<p style="margin-top:12px"><b class="cash">${cash>rival?T('你赢了朋友','You beat your friend'):cash<rival?T('这次输给朋友了','Your friend wins this one'):T('打平了','A draw')}</b> ${usd(rival)}</p>`:''}
+  <button class="main" id="s">${T('发给朋友，比同一副牌','Challenge a friend with this deck')}</button><button class="alt" id="r">${T('再来一副','Another deck')}</button><button class="link" id="z">${T('用这副牌重玩','Replay this deck')}</button>${note()}`);
+  draw(beat,best,spy);const text=T(`一万美元穿越五个年份，我拿到 ${usd(cash)}，赢了 ${beat}% 的选法。同一副牌，你来：`,`$10,000 through five past years: I finished with ${usd(cash)}, better than ${beat}% of all possible picks. Same deck, your turn:`);
+  on('s',async e=>{const b=document.getElementById('s'),blob=await new Promise(f=>document.getElementById('c').toBlob(f)),file=new File([blob],'wayback.png',{type:'image/png'});
+    try{if(navigator.canShare&&navigator.canShare({files:[file]}))return await navigator.share({files:[file],text:text+' '+url});if(navigator.share)return await navigator.share({text,url})}catch(x){if(x.name=='AbortError')return}
+    try{await navigator.clipboard.writeText(text+' '+url);b.textContent=T('链接已复制','Link copied')}catch(x){prompt(T('复制这段','Copy this'),text+' '+url)}});
+  on('r',()=>start(Math.random().toString(36).slice(2,9)));on('z',()=>start(seed))}
+function draw(beat,best,spy){const g=document.getElementById('c').getContext('2d'),F='-apple-system,"PingFang SC","Noto Sans SC",system-ui,sans-serif',w=(s,x,y,f,c,a='left')=>{g.font=f+' '+F;g.fillStyle=c;g.textAlign=a;g.fillText(s,x,y)};
+  g.fillStyle='#14213d';g.fillRect(0,0,1080,1350);w(T('穿越炒股','Wayback Trader'),72,112,'700 40px','#a9b8d0');w(T('一万美元，五个年份','$10,000, five years'),1008,112,'400 36px','#a9b8d0','right');
+  let z=150;do{z-=4;g.font='800 '+z+'px '+F}while(g.measureText(usd(cash)).width>936);w(usd(cash),68,282,'800 '+z+'px','#fff');w(T(`赢了 ${beat}% 的选法`,`Better than ${beat}% of all picks`),72,362,'700 50px','#ffb454');
+  log.forEach(({y,t,r},i)=>{const Y=490+i*118;g.fillStyle='#2b3a5c';g.fillRect(72,Y+34,936,2);w(y,72,Y,'800 54px','#a9b8d0');w(name(t),250,Y,'700 50px','#fff');w(pct(r),1008,Y,'700 54px',r>0?'#ffb454':'#8fbcf5','right')});
+  w(T('同几年买标普 500','S&P 500, same years'),72,1130,'400 38px','#a9b8d0');w(usd(spy),1008,1130,'700 42px','#fff','right');w(T('这副牌的最高分','Best possible'),72,1194,'400 38px','#a9b8d0');w(usd(best),1008,1194,'700 42px','#fff','right');
+  w('chokepointpt.github.io/wayback',72,1290,'400 34px','#7f90ad')}
+home();
+</script></body></html>
