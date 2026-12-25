@@ -18,9 +18,12 @@ h1{font-size:44px;line-height:1.12;margin:44px 0 14px;font-weight:800}p{color:va
 .up{color:var(--up)}.down{color:var(--down)}
 .link{color:var(--soft);text-decoration:underline;text-underline-offset:3px;width:100%;margin-top:8px}
 canvas{width:100%;border-radius:14px;display:block;margin-top:14px}.foot{font-size:13px;margin-top:22px}
+.four{display:contents}@media(max-height:480px){.year{font-size:52px}.four{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.pick b{font-size:16px}.pick em{font-size:18px}}
 </style></head><body><main id="m"></main><script src="data.js"></script><script>
 const zh=new URLSearchParams(location.search).get('l')? new URLSearchParams(location.search).get('l')=='zh' : /^zh/.test(navigator.language), T=(a,b)=>zh?a:b, m=document.getElementById('m');
-const START=10000, ROUNDS=5, name=t=>S[t][zh?0:1], pct=r=>(r>0?'+':r<0?'\u2212':'')+Math.abs(r)+'%', cls=r=>r>0?'up':r<0?'down':'', usd=v=>'$'+Math.round(v).toLocaleString('en-US'), grow=(v,r)=>v*(1+r/100);
+const START=10000, ROUNDS=5, name=t=>S[t][zh?0:1], pct=r=>(r>0?'+':r<0?'\u2212':'')+Math.abs(r)+'%', cls=r=>r>0?'up':r<0?'down':'', usd=v=>'$'+Math.round(v).toLocaleString('en-US');
+// Money from whole-number growth factors, one division at the end, so no rounding error builds up.
+const money=(p,n)=>n<2?p*100**(2-n):p/100**(n-2), total=rs=>money(rs.reduce((p,r)=>p*(100+r),1),rs.length);
 document.documentElement.lang=zh?'zh':'en'; if(!zh)document.title='Wayback Trader: $10,000, five years';
 function rng(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 // The seed decides everything, so the same link always deals the same cards.
@@ -41,30 +44,31 @@ function home(){const s=/^[\w-]{1,20}$/.test(q.get('d')||'')?q.get('d'):null;
   on('a',()=>start(s||today()));on('b',()=>start(Math.random().toString(36).slice(2,9)))}
 function start(s){seed=s;D=deal(s);k=0;cash=START;log=[];round()}
 function round(){const{y,c}=D[k];el(`<header><span class="cash">${usd(cash)}</span><span>${k+1} / ${ROUNDS}</span></header><div class="steps">${D.map((_,i)=>`<i class="${i<=k?'on':''}"></i>`).join('')}</div>
-  <div class="year">${y}</div><p id="t">${T('1 月 1 日，全押哪一只？','January 1. Where does it all go?')}</p>${c.map(t=>`<button class="pick" data-t="${t}"><span><b>${name(t)}</b><small>${t}</small></span><em></em></button>`).join('')}<div id="n"></div>`);
+  <div class="year">${y}</div><p id="t" role="status">${T('1 月 1 日，全押哪一只？','January 1. Where does it all go?')}</p><div class="four">${c.map(t=>`<button class="pick" data-t="${t}"><span><b>${name(t)}</b><small>${t}</small></span><em></em></button>`).join('')}</div><div id="n"></div>`);
   m.querySelectorAll('.pick').forEach(b=>b.onclick=()=>choose(b.dataset.t))}
-function choose(t){const{y,c}=D[k],r=S[t][2][y],before=cash;cash=grow(cash,r);log.push({y,t,r});
+function choose(t){const{y,c}=D[k],r=S[t][2][y],before=cash;log.push({y,t,r});cash=total(log.map(x=>x.r));
   m.querySelectorAll('.pick').forEach(b=>{const x=S[b.dataset.t][2][y],e=b.querySelector('em');e.textContent=pct(x);e.className=cls(x);b.disabled=true;if(b.dataset.t==t)b.classList.add('me')});
-  document.getElementById('t').innerHTML=`${usd(before)} → <b class="cash">${usd(cash)}</b><br>${T('同年标普 500','S&P 500 that year')} ${pct(SP[y])}`;
+  document.getElementById('t').innerHTML=`${name(t)} ${pct(r)}<br>${usd(before)} → <b class="cash">${usd(cash)}</b><br>${T('同年标普 500 ETF（SPY）','S&P 500 ETF (SPY) that year')} ${pct(SP[y])}`;
   document.getElementById('n').innerHTML=`<button class="main" id="x">${k+1<ROUNDS?T('穿越到下一年','Jump to the next year'):T('看成绩单','See my scorecard')}</button>`;
-  on('x',()=>{k++;k<ROUNDS?round():end()});document.getElementById('x').scrollIntoView({block:'nearest'})}
+  on('x',()=>{k++;k<ROUNDS?round():end()});const x=document.getElementById('x');x.focus({preventScroll:true});x.scrollIntoView({block:'nearest'})}
 // Every possible way to play this deck: 4 to the 5th = 1,024.
-function paths(){return D.reduce((a,{y,c})=>a.flatMap(v=>c.map(t=>grow(v,S[t][2][y]))),[START])}
-function end(){const all=paths(),beat=Math.floor(all.filter(v=>v<cash-1e-6).length/all.length*100),best=Math.max(...all),spy=D.reduce((v,{y})=>grow(v,SP[y]),START);
-  const url=`https://chokepointpt.github.io/wayback/?d=${seed}&s=${Math.round(cash)}`;
+function paths(){return D.reduce((a,{y,c})=>a.flatMap(p=>c.map(t=>p*(100+S[t][2][y]))),[1]).map(p=>money(p,ROUNDS))}
+function end(){const all=paths(),beat=Math.floor(all.filter(v=>v<cash).length/all.length*100),best=Math.max(...all),spy=total(D.map(({y})=>SP[y])),mine=Math.round(cash);
+  const url=`https://chokepointpt.github.io/wayback/?d=${seed}&s=${mine}`;
   el(`<header><b>${T('成绩单','Scorecard')}</b></header><canvas id="c" width="1080" height="1350" role="img" aria-label="${usd(cash)}"></canvas>
-  ${rival!==null&&seed==q.get('d')?`<p style="margin-top:12px"><b class="cash">${cash>rival?T('你赢了朋友','You beat your friend'):cash<rival?T('这次输给朋友了','Your friend wins this one'):T('打平了','A draw')}</b> ${usd(rival)}</p>`:''}
+  ${rival!==null&&seed==q.get('d')?`<p style="margin-top:12px"><b class="cash">${mine>rival?T('你赢了朋友','You beat your friend'):mine<rival?T('这次输给朋友了','Your friend wins this one'):T('打平了','A draw')}</b> ${usd(rival)}</p>`:''}
   <button class="main" id="s">${T('发给朋友，比同一副牌','Challenge a friend with this deck')}</button><button class="alt" id="r">${T('再来一副','Another deck')}</button><button class="link" id="z">${T('用这副牌重玩','Replay this deck')}</button>${note()}`);
   draw(beat,best,spy);const text=T(`一万美元穿越五个年份，我拿到 ${usd(cash)}，赢了 ${beat}% 的选法。同一副牌，你来：`,`$10,000 through five past years: I finished with ${usd(cash)}, better than ${beat}% of all possible picks. Same deck, your turn:`);
   on('s',async e=>{const b=document.getElementById('s'),blob=await new Promise(f=>document.getElementById('c').toBlob(f)),file=new File([blob],'wayback.png',{type:'image/png'});
     try{if(navigator.canShare&&navigator.canShare({files:[file]}))return await navigator.share({files:[file],text:text+' '+url});if(navigator.share)return await navigator.share({text,url})}catch(x){if(x.name=='AbortError')return}
     try{await navigator.clipboard.writeText(text+' '+url);b.textContent=T('链接已复制','Link copied')}catch(x){prompt(T('复制这段','Copy this'),text+' '+url)}});
   on('r',()=>start(Math.random().toString(36).slice(2,9)));on('z',()=>start(seed))}
-function draw(beat,best,spy){const g=document.getElementById('c').getContext('2d'),F='-apple-system,"PingFang SC","Noto Sans SC",system-ui,sans-serif',w=(s,x,y,f,c,a='left')=>{g.font=f+' '+F;g.fillStyle=c;g.textAlign=a;g.fillText(s,x,y)};
+function draw(beat,best,spy){document.getElementById('c').setAttribute('aria-label',[usd(cash),T(`赢了 ${beat}% 的选法`,`Better than ${beat}% of all picks`),...log.map(({y,t,r})=>`${y} ${name(t)} ${pct(r)}`),T('标普 500 ETF（SPY）','S&P 500 ETF (SPY)')+' '+usd(spy),T('最高分','Best possible')+' '+usd(best)].join(T('，',', ')));
+  const g=document.getElementById('c').getContext('2d'),F='-apple-system,"PingFang SC","Noto Sans SC",system-ui,sans-serif',w=(s,x,y,f,c,a='left')=>{g.font=f+' '+F;g.fillStyle=c;g.textAlign=a;g.fillText(s,x,y)};
   g.fillStyle='#14213d';g.fillRect(0,0,1080,1350);w(T('穿越炒股','Wayback Trader'),72,112,'700 40px','#a9b8d0');w(T('一万美元，五个年份','$10,000, five years'),1008,112,'400 36px','#a9b8d0','right');
   let z=150;do{z-=4;g.font='800 '+z+'px '+F}while(g.measureText(usd(cash)).width>936);w(usd(cash),68,282,'800 '+z+'px','#fff');w(T(`赢了 ${beat}% 的选法`,`Better than ${beat}% of all picks`),72,362,'700 50px','#ffb454');
   log.forEach(({y,t,r},i)=>{const Y=490+i*118;g.fillStyle='#2b3a5c';g.fillRect(72,Y+34,936,2);w(y,72,Y,'800 54px','#a9b8d0');w(name(t),250,Y,'700 50px','#fff');w(pct(r),1008,Y,'700 54px',r>0?'#ffb454':'#8fbcf5','right')});
-  w(T('同几年买标普 500','S&P 500, same years'),72,1130,'400 38px','#a9b8d0');w(usd(spy),1008,1130,'700 42px','#fff','right');w(T('这副牌的最高分','Best possible'),72,1194,'400 38px','#a9b8d0');w(usd(best),1008,1194,'700 42px','#fff','right');
+  w(T('同几年买标普 500 ETF（SPY）','S&P 500 ETF (SPY), same years'),72,1130,'400 38px','#a9b8d0');w(usd(spy),1008,1130,'700 42px','#fff','right');w(T('这副牌的最高分','Best possible'),72,1194,'400 38px','#a9b8d0');w(usd(best),1008,1194,'700 42px','#fff','right');
   w('chokepointpt.github.io/wayback',72,1290,'400 34px','#7f90ad')}
 home();
 </script></body></html>
